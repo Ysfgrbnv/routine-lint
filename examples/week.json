@@ -1,0 +1,28 @@
+{
+  "name": "Example weekday routine",
+  "timezone": "Europe/Istanbul",
+  "steps": [
+    {
+      "id": "walk",
+      "title": "Walk",
+      "start": "07:00",
+      "durationMinutes": 30,
+      "days": [
+        "Mon",
+        "Wed",
+        "Fri"
+      ]
+    },
+    {
+      "id": "journal",
+      "title": "Journal",
+      "start": "07:40",
+      "durationMinutes": 10,
+      "days": [
+        "Mon",
+        "Wed",
+        "Fri"
+      ]
+    }
+  ]
+}
